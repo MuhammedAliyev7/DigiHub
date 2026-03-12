@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DigiHub.Domain", "src\DigiHub.Domain\DigiHub.Domain.csproj", "{05EE9AD5-7302-456B-B47F-855A55674BFC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DigiHub.Application", "src\DigiHub.Application\DigiHub.Application.csproj", "{E45B56DF-AAEF-4808-8FDD-29128C1C0C7A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DigiHub.Infrastructure", "src\DigiHub.Infrastructure\DigiHub.Infrastructure.csproj", "{2827C318-5274-456E-9C63-265498969D53}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DigiHub.API", "src\DigiHub.API\DigiHub.API.csproj", "{468D5901-701D-4F3D-B20F-EB54E4995568}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DigiHub.UnitTests", "tests\DigiHub.UnitTests\DigiHub.UnitTests.csproj", "{8B5E21BD-2900-407A-B397-F41F5D42D9BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05EE9AD5-7302-456B-B47F-855A55674BFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05EE9AD5-7302-456B-B47F-855A55674BFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05EE9AD5-7302-456B-B47F-855A55674BFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05EE9AD5-7302-456B-B47F-855A55674BFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E45B56DF-AAEF-4808-8FDD-29128C1C0C7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E45B56DF-AAEF-4808-8FDD-29128C1C0C7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E45B56DF-AAEF-4808-8FDD-29128C1C0C7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E45B56DF-AAEF-4808-8FDD-29128C1C0C7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2827C318-5274-456E-9C63-265498969D53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2827C318-5274-456E-9C63-265498969D53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2827C318-5274-456E-9C63-265498969D53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2827C318-5274-456E-9C63-265498969D53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{468D5901-701D-4F3D-B20F-EB54E4995568}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{468D5901-701D-4F3D-B20F-EB54E4995568}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{468D5901-701D-4F3D-B20F-EB54E4995568}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{468D5901-701D-4F3D-B20F-EB54E4995568}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B5E21BD-2900-407A-B397-F41F5D42D9BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B5E21BD-2900-407A-B397-F41F5D42D9BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B5E21BD-2900-407A-B397-F41F5D42D9BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B5E21BD-2900-407A-B397-F41F5D42D9BF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

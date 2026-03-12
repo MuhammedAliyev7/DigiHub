@@ -1,0 +1,11 @@
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\bin\Debug\net8.0\DigiHub.Domain.deps.json
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\bin\Debug\net8.0\DigiHub.Domain.dll
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\bin\Debug\net8.0\DigiHub.Domain.pdb
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.AssemblyInfoInputs.cache
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.AssemblyInfo.cs
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.dll
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\refint\DigiHub.Domain.dll
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\DigiHub.Domain.pdb
+C:\Users\Xliye_ra61\Downloads\DigiHub\src\DigiHub.Domain\obj\Debug\net8.0\ref\DigiHub.Domain.dll

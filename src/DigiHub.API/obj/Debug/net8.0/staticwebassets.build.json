@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "yQppYyiHlB0wf67FL41SrQzwchmeNQIYlz32wkRUE4o=",
+  "Source": "DigiHub.API",
+  "BasePath": "_content/DigiHub.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

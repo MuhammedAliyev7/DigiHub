@@ -1,0 +1,432 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.API\\DigiHub.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.API\\DigiHub.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.API\\DigiHub.API.csproj",
+        "projectName": "DigiHub.API",
+        "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.API\\DigiHub.API.csproj",
+        "packagesPath": "C:\\Users\\Xliye_ra61\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Xliye_ra61\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj": {
+                "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj"
+              },
+              "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\DigiHub.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\DigiHub.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.8, )",
+              "versionCentrallyManaged": true
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "6.12.0",
+            "FluentValidation": "11.9.2",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.8",
+            "Microsoft.EntityFrameworkCore": "8.0.8",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.8",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.8",
+            "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.1",
+            "Microsoft.NET.Test.Sdk": "17.10.0",
+            "Moq": "4.20.70",
+            "Swashbuckle.AspNetCore": "6.5.0",
+            "System.IdentityModel.Tokens.Jwt": "7.5.1",
+            "xunit": "2.6.6",
+            "xunit.runner.visualstudio": "2.5.6"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj",
+        "projectName": "DigiHub.Application",
+        "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj",
+        "packagesPath": "C:\\Users\\Xliye_ra61\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Xliye_ra61\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj": {
+                "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.9.2, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.1, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "6.12.0",
+            "FluentValidation": "11.9.2",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.8",
+            "Microsoft.EntityFrameworkCore": "8.0.8",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.8",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.8",
+            "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.1",
+            "Microsoft.NET.Test.Sdk": "17.10.0",
+            "Moq": "4.20.70",
+            "Swashbuckle.AspNetCore": "6.5.0",
+            "System.IdentityModel.Tokens.Jwt": "7.5.1",
+            "xunit": "2.6.6",
+            "xunit.runner.visualstudio": "2.5.6"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj",
+        "projectName": "DigiHub.Domain",
+        "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj",
+        "packagesPath": "C:\\Users\\Xliye_ra61\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Xliye_ra61\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "6.12.0",
+            "FluentValidation": "11.9.2",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.8",
+            "Microsoft.EntityFrameworkCore": "8.0.8",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.8",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.8",
+            "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.1",
+            "Microsoft.NET.Test.Sdk": "17.10.0",
+            "Moq": "4.20.70",
+            "Swashbuckle.AspNetCore": "6.5.0",
+            "System.IdentityModel.Tokens.Jwt": "7.5.1",
+            "xunit": "2.6.6",
+            "xunit.runner.visualstudio": "2.5.6"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\DigiHub.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\DigiHub.Infrastructure.csproj",
+        "projectName": "DigiHub.Infrastructure",
+        "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\DigiHub.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Xliye_ra61\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Xliye_ra61\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj": {
+                "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Application\\DigiHub.Application.csproj"
+              },
+              "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj": {
+                "projectPath": "C:\\Users\\Xliye_ra61\\Downloads\\DigiHub\\src\\DigiHub.Domain\\DigiHub.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.8, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.8, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.1, )",
+              "versionCentrallyManaged": true
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[7.5.1, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "6.12.0",
+            "FluentValidation": "11.9.2",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.8",
+            "Microsoft.EntityFrameworkCore": "8.0.8",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.8",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.8",
+            "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.1",
+            "Microsoft.NET.Test.Sdk": "17.10.0",
+            "Moq": "4.20.70",
+            "Swashbuckle.AspNetCore": "6.5.0",
+            "System.IdentityModel.Tokens.Jwt": "7.5.1",
+            "xunit": "2.6.6",
+            "xunit.runner.visualstudio": "2.5.6"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
